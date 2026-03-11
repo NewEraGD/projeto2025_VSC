@@ -1,20 +1,19 @@
 *{
-    font-family: 'poppins', sans-serif;
+    font-family: "poppins", sans-serif;
 }
 
-body{
-    background-color: cadetblue;
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
 }
-
+i{
+    font-size: 30px;
+}
 ul{
-    background-color: white;
-    padding: 40px;
-    
+    display: flex;
+    flex-direction: row;
+    gap: 35px;
+    font-size: 20px;
 }
-
-li{
-    padding: 20px;
-    
-}
-
 
